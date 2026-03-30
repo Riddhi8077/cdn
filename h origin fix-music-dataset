@@ -1,0 +1,410 @@
+[33m914bec9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfix-music-dataset[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/fix-music-dataset[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m feat: add music industry revenue dataset
+[33m8dfaf42[m feat(curriculam): added data.json in cdn for workshop-build-a-zoo-animal-scatterplot (#391)
+[33me2fe53e[m feat: 3 more language characters (#390)
+[33m7fe8bbc[m feat:  adds new topological files for d3 world map project (#386)
+[33md2a870d[m Add speaking-practice files to sounds and remove subfolder (#389)
+[33mf49939e[m Add chp4 md2 what each department does audio (#388)
+[33m54d42e1[m chore: patch prism dark mode for consistency
+[33mce949dc[m chore: add prism dark mode
+[33m5ca489f[m feat: add luis to animation characters (#387)
+[33m571259d[m Fix audio filenames for speaking practices (#385)
+[33mc74c07f[m chore: remove engine_cc (#379)
+[33mc6b6822[m feat(curriculum): Add speaking practice audio files to a subfolder (#384)
+[33mda48a47[m numbers below 100 (#383)
+[33mf43105f[m feat: more language assets (#382)
+[33me5af999[m feat: add warm-up audio describing people at work (#381)
+[33mbe3284d[m fix: rename audio file to correct typo in name (#380)
+[33m9615a96[m [ImgBot] Optimize images (#378)
+[33ma55d579[m feat: add image for Rosetta - Cut a Rectangle (#377)
+[33m384db31[m add: Chp 4 md 3 animation sounds (#376)
+[33m66d9351[m add data file for d3 dashboard (#371)
+[33mca62fae[m feat: adds new world pop csv file for d3 project (#373)
+[33m9563781[m feat: add current algoliasearch and autocomplete scripts (#375)
+[33m6876615[m feat: add A1 Spanish describing a company audios (#374)
+[33m61a2851[m feat: add numbers 30 to 100 practice audio (#372)
+[33mfa16ddf[m feat: add images for intro to npm lessons (#370)
+[33m2f2eb36[m feat: add images for d3 lectures (#369)
+[33md0bd906[m replace the tone image (#368)
+[33m6288f74[m fix: replace image (#367)
+[33md009f84[m fix: replace zh a1 pinyin initials audio (#366)
+[33m227afb5[m feat(curriculum): Add A1 Chinese pinyin practice audio (#365)
+[33macf1714[m feat(curriculum): Add A1 Chinese pinyin audios and update the audio names in the greeting chapter (#364)
+[33m94ecdef[m feat: add pinyin tones image (#363)
+[33m31fb0f7[m breaking: remove easter/egg test file (#362)
+[33ma07c8fc[m release(.github): remove dry-run flag (#361)
+[33mea24f93[m test: add file to check rclone sync works (#360)
+[33m4f4b19b[m refactor(.github): rclone sync dry-run (#359)
+[33m561564b[m Revert "refactor(.github): use rclone (refactor) for efficient (refactor) upl…" (#358)
+[33m63ca9ee[m refactor(.github): use rclone (refactor) for efficient (refactor) upload (#355)
+[33ma7de453[m Chore: replace company3-breakroom by removing the bottles (#357)
+[33m7cc9320[m chore: rename Spanish audio files (#356)
+[33m99f5d12[m feat: more animation assets (#354)
+[33mf486cce[m chore: compress language images (#353)
+[33mf28e23c[m feat: add basic personal details audios (#352)
+[33m217a2a2[m chore: add vtt file for map method video (#347)
+[33mcb95e19[m feat(curriculum): Add new Spanish characters (#351)
+[33m462c6cf[m hello world (#350)
+[33m19e1756[m feat(curriculum): Add new Chinese characters to cdn (#349)
+[33medf21c6[m feat: add png file for logo
+[33m5155463[m feat: add mixed numbers audios (#348)
+[33me6c8fb3[m chore: move json for scatterplot d3 project to cdn (#346)
+[33m4138c21[m feat: add images for color theory lesson (#343)
+[33m9bc1c0e[m feat: add numbers audios for the A1 Spanish curriculum (#344)
+[33m9e13f27[m add vocabulary audio and change 1.2 audio (#342)
+[33m2d18a4f[m feat: add first questions numbers audio (#340)
+[33m392c94e[m fix: delete duplicated image and rename correctly (#339)
+[33md88d5bc[m add Chinese curriculum audios (#337)
+[33m0565502[m feat: add json data files for interfaces-and-types lab (#334)
+[33m3eabf92[m feat: add first questions warmup audio (#336)
+[33m92de0ce[m chore(learn): add Chinese character images (#335)
+[33m15c26d4[m feat: add images for typescript `interface and types lab` (#333)
+[33m799a6b8[m chore: remove unused file (#331)
+[33m41deb13[m chore: delete unused image (#326)
+[33m682a8bb[m feat: add alphabet practice audio file (#329)
+[33mdb90415[m feat: add images for When Is the alt Attribute Needed, and What Are Some Examples of Good Alt Text? (#327)
+[33m35f9339[m chore: rename file to remove spaces (#325)
+[33me19a16b[m feat: add Spanish a1 vowels audio files (#324)
+[33m6546e17[m feat: add image for Understanding the HTTP request-response model (#320)
+[33m815e8ad[m feat Add A1 Spanish audio: Chapter 1 Module 2 vocabulary (#323)
+[33m2e6000c[m chore: add bar chart project data to CDN (#321)
+[33m0f54cac[m add alphabet (#319)
+[33m12c9242[m Fix wrongly named audios from the A1 Spanish (#318)
+[33m717ee06[m feat/ Add ES A1 chapter 1 audios (#317)
+[33m1796fe3[m fix(curriculum): put size in the forum-latest image CDN  (#316)
+[33m48fbc2e[m chore: delete duplicate images (#315)
+[33m742e2a5[m add images for trees and graphs lecture (#314)
+[33m5db3eb2[m Feat/update images (#312)
+[33m3f922a2[m feat: add full stack open images (#313)
+[33mad585e4[m fix speaking tasks audio names (#310)
+[33m1388119[m feat: Add demo files for speaking practice (#309)
+[33mab61caf[m chore: resize tarot card images (#306)
+[33m0d77ccb[m feat: add images for whitespace in design lecture (#307)
+[33m5ed84e4[m add new cat image (#305)
+[33mcc8712a[m feat: add images for python lectures on data structures (#303)
+[33m0a9086b[m feat: add tarot cards (#302)
+[33m38c7c31[m chore: add new cat images (#301)
+[33m9f847e7[m fix: remove mistakes in images (#300)
+[33mba02cf4[m chore: add forum images (#297)
+[33m55539b8[m add team picture (#298)
+[33mc4e3f6b[m video worshop resources. (#296)
+[33macee541[m feat: initial Spanish audio files (#295)
+[33m94ff36a[m feat: add newspaper layout lab asset (#294)
+[33m95efe81[m chore: add memory light game sound files (#293)
+[33m3f9a031[m feat: update footer april 2025 (#292)
+[33m155f46e[m feat: add map video (#290)
+[33m79bd753[m feat: Add HTML Accessibility lab 1 & 2 images (#289)
+[33m4151d02[m fix: add two more AWS assets to the CDN (#288)
+[33mc1fe1fe[m fix: server aws bucket files on CDN instead (#287)
+[33m1a71bda[m feat: add regex lecture transcript images (#286)
+[33md6b9d20[m feat: add correct College Algebra and Trigonometry book (#285)
+[33m5dd7a75[m feat: add exam-environment practice audio (#284)
+[33ma95d259[m Added the drum machine project sounds (#283)
+[33m0d35cbe[m feat: add algorithm gifs back for coding interview prep (#282)
+[33m33bf142[m add images (#281)
+[33m2054ae5[m feat: add blog post card lab image (#280)
+[33m7f20b42[m fix: correct audio in dialog 14-2 (#279)
+[33ma1bdef8[m feat:semantic html lab images (#275)
+[33m5b70a65[m feat: add lab images (#278)
+[33me249fcb[m feat(curriculum): add new audio files to the English Curriculum (#277)
+[33m0b1a030[m feat: add magazine cover image placeholder (#272)
+[33m3b2d950[m feat: add lightbox resources (#276)
+[33m997d7d5[m feat: add fCC gravatar image (#274)
+[33m6d8d4d4[m add assets (#273)
+[33mf483927[m feat: add business card image (#271)
+[33m1fc6372[m feat: add recipe image (#270)
+[33m565abdd[m feat: update footer 7-24 (#269)
+[33me455564[m chore: remove redundant MathJax file (#267)
+[33mc77647d[m fix: add missing MathJax resources, update path (#266)
+[33m030bc50[m feat(curriculum/ python): add linear equation img (#265)
+[33m0786318[m feat: add MathJax 3.2.2 script (#264)
+[33mbf2688a[m feat(curriculum/ python):  equation solver asset (#263)
+[33mfd4ed6a[m fix(curriculum): replace 5.2-3.mp3 (#262)
+[33m38731e4[m feat(curriculum): add assets for python project (#261)
+[33m3dc2580[m chore: adding audio clip for applied accessibility lesson (#260)
+[33m41c188e[m chore: moving assets for legacy content to cdn repo (#258)
+[33mf57eea1[m chore: adding JS music player tracks and imgs (#256)
+[33mf4b2625[m feat: add dummy forum data (#254)
+[33m419f825[m feat: last trending footer (#252)
+[33m344c33f[m feat: add new camp banner to CDN (#253)
+[33m893aa33[m [ImgBot] Optimize images (#251)
+[33m366b069[m chore: adding updated trombone logo image (#250)
+[33m88c9973[m feat: add image for learn variables and operators The Odin Project (#249)
+[33mab82b7d[m feat: add footer FEB 24 (#248)
+[33m9884274[m feat/add-npc-files-and-animations (#247)
+[33ma13e0df[m feat: add footer app store badges (#244)
+[33m78f0e16[m [ImgBot] Optimize images (#243)
+[33mb9b0b48[m feat: update January 2024 footer for Japanese (#241)
+[33m689d50f[m feat: more flexbox images (#242)
+[33me64c296[m feat: update footer for JAN 24 (#240)
+[33mc866bb9[m feat(curriculum): add assets for python projects (#235)
+[33mfb7294e[m [ImgBot] Optimize images (#239)
+[33m1a39df5[m feat: The Odin Project pictures (#238)
+[33mf57bf38[m [ImgBot] Optimize images (#237)
+[33m09f0f2d[m feat: add english animation assets (#233)
+[33ma70272f[m feat: add asset to Sudoku solver project (#236)
+[33mecbc0fc[m feat: add binary search tree asset (#234)
+[33m3d75de0[m feat: update footer NOV23 (#231)
+[33m978d664[m feat(actions): add a comment when web ui is used
+[33mb02c292[m feat(Vue supplementary curriculum): adding quiz.json file for quiz app project (#224)
+[33md3b7426[m feat/footer september 23 (#223)
+[33mef9bab1[m feat: updated puck logo (#221)
+[33m99880b1[m feat: add footer AUG 23 (#220)
+[33m0527952[m chore(deps): update actions/checkout digest to f43a0e5 (#219)
+[33mbbf3f74[m feat: add jul23 footer (#216)
+[33m7f29f0b[m [ImgBot] Optimize images (#218)
+[33m2fa6531[m feat(platform): add microsoft signature (#217)
+[33m900dbf4[m feat: new images for The Box Model block The Odin Project (#215)
+[33m841b2e6[m chore: update Japanese footer July 2023 (#212)
+[33md20a3da[m chore(deps): update actions/checkout digest to c85c95e (#213)
+[33mba64e09[m chore(deps): pin actions/checkout action to 8e5e7e5 (#211)
+[33m197c47a[m fix: trailing space causing validation errors (#210)
+[33md958d78[m Update footer MAY 2023 (#207)
+[33m3312177[m fix: add action to block change made on GitHub (#208)
+[33m0e3f508[m feat: add small platform logos (#206)
+[33m08ea119[m chore: remove large files (#205)
+[33ma663f0c[m feat: add pictures for exercise D - The Odin Project (#204)
+[33md12ea91[m chore: update Japanese footer May 2023 (#203)
+[33mb53fe3b[m feat: update trending APR 23 (#202)
+[33m3dfc058[m [ImgBot] Optimize images (#201)Co-authored-by: ImgBotApp <ImgBotHelp@gmail.com>
+[33mdbfd2ff[m Delete Quincy Larson Album Art.jpg
+[33md5e6878[m Add Quincy Larson album cover art for MP3 player project
+[33mbafe81a[m Add mp3 files and art for mp3 player curriculum project
+[33mcd6bd15[m chore(deps): update actions/checkout digest to 8e5e7e5 (#200)
+[33mbc59a73[m chore: update Japanese footer Apr 2023 (#199)
+[33m063437c[m chore: update built CSS files for the Ghost Workaround theme (#198)
+[33mb8babd2[m feat: add Prism v1.29.0 file for highlighting, the base theme, and plugins we use for News (#197)
+[33m992fa6a[m feat: update footer to March 2023 (#193)
+[33m4ad5e7f[m chore: update testable-projects-fcc (#196)
+[33m284a846[m chore(deps): update actions/checkout digest to 8f4b7f8 (#195)
+[33mbb11a6d[m chore: update testable-projects-fcc (#194)
+[33m431c43d[m chore: update testable-projects-fcc (#191)
+[33m76a2592[m chore: update testable-projects-fcc (#190)
+[33mfb2ddf1[m chore(deps): update actions/checkout digest to 24cb908 (#185)
+[33m680cc87[m feat: update Chinese footers Feb. 2023 (#184)
+[33m5c76e8d[m feat(CDN): update footer FEB 23 (#183)
+[33m2240e5d[m chore: update Japanese footer Feb 2023 (#182)
+[33m88d5373[m feat: adding json data for js fcc news author project (#181)
+[33mf639dea[m feat: update footer january 23 (#180)
+[33m1b280d8[m chore: updated italian footer jan 2023 (#179)
+[33md4cb301[m chore: update Japanese footer Jan 2023 (#177)
+[33me3528c8[m chore(deps): update actions/checkout digest to ac59398 (#178)
+[33mf1c304f[m chore: update footer Dec 2022 (#176)
+[33m61afa2f[m chore(deps): update actions/checkout digest to 755da8c (#175)
+[33mf663379[m chore: update Japanese footer Dec 22 (#174)
+[33mdb3496a[m chore: remove older cash lib (#172)
+[33m2a7537d[m footer Nov22 (#173)
+[33m86be106[m fix(login): use fCC CDN for serving assets (#171)
+[33m1c2339e[m chore: update Japanese footer Nov 22 (#170)
+[33m27e4cba[m chore: update footer English (#169)
+[33ma57ddaa[m chore: add prism julia (#167)
+[33mc2793ed[m chore(deps): update github actions to 93ea575 (#166)
+[33m5fab0ec[m chore: add trending file and dayjs locale for Indonesian (#163)
+[33m1472916[m chore: create yaml file for indonesian (#162)
+[33m0db6ba3[m chore: update Urdu trending guides Oct 2022 (#161)
+[33me553aeb[m chore: add default images for chapter (#159)
+[33m1a41ad4[m feat: add dayjs locale files for recent languages (#156)
+[33m0a7dad3[m Update sept 22 footer (#157)
+[33m44de7dd[m chore: update Japanese footer Oct 22 (#158)
+[33mbb8d5f2[m feat: add Haitian trending file (#155)
+[33mca74773[m feat add Chinese traditional footer (#153)
+[33m173a8b8[m feat add Ukrainian trending (#154)
+[33m0ea4464[m feat: add German trending file (#152)
+[33m2652a85[m chore(release): update testable-projects-fcc bundle on cdn
+[33mf135ccf[m feat: add French and Korean trending files (#151)
+[33ma2d9e35[m footer july 2022 (#150)
+[33m2ba3d32[m chore: adding music player files for new js project (#149)
+[33mc6c4fe5[m [ImgBot] Optimize images (#148)
+[33m30efbd0[m Create swahili.yaml
+[33m9a4c027[m Delete urdu.yml
+[33m641fc35[m chore: create urdu footer
+[33m49b42e8[m fix: update to cat images (#147)
+[33m67085db[m Update footer June 22 (#143)
+[33m61131d1[m replaced allen quote image (#145)
+[33m8d1b99d[m feat: new italian footer (#142)
+[33ma151774[m chore(release): update testable-projects-fcc bundle on cdn
+[33m62f91c9[m feat: create math-code-test-b (#131)
+[33m32d6676[m chore(deps): pin dependencies (#138)
+[33m2ef6595[m Create prism-dart.min.js (#137)
+[33m484aad2[m fix: update and move ghost-workaround-theme assets (#136)
+[33mf91ee5b[m feat: add assets for temporary News theme (#135)
+[33m363dadc[m chore(release): update testable-projects-fcc bundle on cdn
+[33m26030cf[m chore: update trending articles in pt-BR (#134)
+[33mdef69aa[m chore(i18n): new italian footer (#133)
+[33m7bb2aef[m chore(release): update testable-projects-fcc bundle on cdn
+[33ma5ce3d2[m update-footer-may22 (#132)
+[33mc1d87e8[m new italian footer (#130)
+[33m8f40f54[m feat: update footer Apr 2022 (#129)
+[33m17156d1[m feat: add bengali trending articles.
+[33mfb08f3d[m fix: math code tests errors (#126)
+[33m8dd8d36[m feat: add Urdu dayjs and trending files (#128)
+[33m9e270a5[m chore(renovate): use common global config
+[33ma66af87[m Update math-code-test-a.py (#125)
+[33ma9a963b[m Create math-code-test-a.py (#123)
+[33m70075f6[m feat: add trending YAML files for each locale (#121)
+[33m7e308d9[m chore: add action to link hosted yaml files (#122)
+[33m834fbdf[m chore(release): update testable-projects-fcc bundle on cdn
+[33mdb5b32e[m feat: add favicon.png (#119)
+[33m15281cb[m Delete CONTRIBUTE.md
+[33mecf5b13[m docs: update readme
+[33m35b967b[m chore(release): update testable-projects-fcc bundle on cdn
+[33m84690fb[m chore(release): update testable-projects-fcc bundle on cdn
+[33m968e676[m feat: add Arabic and Bengali dayjs locales (#118)
+[33m73502d4[m chore(release): update testable-projects-fcc bundle on cdn
+[33ma694a92[m chore(release): update testable-projects-fcc bundle on cdn
+[33m613002c[m feat: add ja and uk dayjs locales (#117)
+[33mcedf335[m fix: add en dayjs locale (#116)
+[33m8e74a62[m feat: add pt-br, zh-cn, and it Day.js locales (#115)
+[33m697b854[m fix: image extensions (#113)
+[33m6775065[m chore: [ImgBot] Optimize images (#112)
+[33mb59884c[m feat: add images (#111)
+[33m76d21e9[m [ImgBot] Optimize images (#110)
+[33m44bf54c[m feat: add images to replace short URLs (#109)
+[33m814ed95[m [ImgBot] Optimize images (#107)
+[33mb50bc43[m Update html course files
+[33m151d5f5[m Add files for HTML course
+[33m9413a3e[m Create readme.md
+[33m4714a91[m Delete html
+[33m9fb8ded[m Create html
+[33ma62b908[m chore(release): update testable-projects-fcc bundle on cdn
+[33mc92edbf[m [ImgBot] Optimize images (#106)
+[33m98190b7[m feat: images from Project Euler 461-480 (#105)
+[33meeea3d2[m [ImgBot] Optimize images (#104)
+[33m7a92031[m feat: add images from Project Euler 441-460 (#103)
+[33mda6eb80[m [ImgBot] Optimize images (#102)
+[33meded510[m feat: add images from Project Euler 421-440 (#101)
+[33m9cab213[m [ImgBot] Optimize images (#100)
+[33m7c4f7ab[m feat: add images from Project Euler 401-420 (#99)
+[33m6c2dd5e[m [ImgBot] Optimize images (#98)
+[33m33bb704[m feat: add images from Project Euler 381-400 (#97)
+[33m160b3e9[m chore(release): update testable-projects-fcc bundle on cdn
+[33m914c9ff[m feat: add images from Project Euler 361-380 (#96)
+[33m6d2fbcc[m [ImgBot] Optimize images (#95)
+[33m35fc789[m [ImgBot] Optimize images (#94)
+[33mff75e52[m feat: add images from Project Euler 341-360 (#93)
+[33m5bfb99f[m feat: add images from Project Euler 321-340 (#92)
+[33m12ae277[m [ImgBot] Optimize images (#91)
+[33m60e2860[m feat: add images from Project Euler 301-320 (#90)
+[33m5eafd75[m feat: add images from Project Euler 281-300
+[33m58a2be6[m feat: add images from Project Euler 261-280 (#88)
+[33m95ee0de[m [ImgBot] Optimize images (#87)
+[33m280344d[m feat: add images from Project Euler 241-260 (#86)
+[33m94c0777[m [ImgBot] Optimize images (#85)
+[33mf3f18be[m feat: add images from Project Euler 221-240 (#84)
+[33m44d8654[m feat: add images from Project Euler 181-200 (#82)
+[33m632753b[m feat: add images from Project Euler 201-220 (#83)
+[33mfc42e3c[m [ImgBot] Optimize images (#81)
+[33me9033fe[m feat: add images from Project Euler 161-180 (#80)
+[33m3a786dd[m [ImgBot] Optimize images (#79)
+[33mea3dbdb[m feat: add images from Project Euler 141-160 (#78)
+[33m745d2f2[m feat: add images from Project Euler 121-140 (#77)
+[33mb535e54[m [ImgBot] Optimize images (#76)
+[33me9c3963[m feat: add images from Project Euler 101-120 (#75)
+[33mdb65582[m feat: add icon for emails
+[33me565246[m chore(release): update testable-projects-fcc bundle on cdn
+[33m3a29fa0[m chore(release): update testable-projects-fcc bundle on cdn
+[33ma53f47d[m Configure Renovate (#74)
+[33m95c16ab[m cdn(image): add fcc logo (#73)
+[33mb414789[m feat: add box-model images (#71)
+[33m6e08edb[m feat: add dayjs assets (#70)
+[33m20d8c16[m chore(release): update testable-projects-fcc bundle on cdn
+[33m816211c[m chore(release): update testable-projects-fcc bundle on cdn
+[33ma8b3c42[m feat: css cafe menu (#69)
+[33m0eba1c2[m feat: add prism min map files (#68)
+[33mc634d23[m fix: correct file name case (#67)
+[33mbdec555[m fix: kebab case file names (#66)
+[33m2d78655[m feat: add RWD projects images (#65)
+[33mf37b0bb[m chore(release): update testable-projects-fcc bundle on cdn
+[33mb5a27cc[m chore: test the changes on S3
+[33mc3d080c[m feat: add codeowners
+[33m8423f62[m feat: add s3 sync workflow
+[33ma55c5fa[m feat: add meta, remove extraneous files
+[33m2ea4aff[m chore(travis-CI): update testable-projects-fcc bundle
+[33m2b4a8ac[m Revert "fix: change referrer policy for testable projects (#62)" (#63)
+[33m4f14f1b[m fix: change referrer policy for testable projects (#62)
+[33mc162d91[m add unity course assets (#61)
+[33m1ee044c[m Create readme.md
+[33m70cf55d[m Add zipped slides file for YouTube course
+[33m80788bc[m Add slides for YouTube database course
+[33m93d6a06[m feat: Add coderadio meta image (#60)
+[33mb40b5ee[m feat: add dayjs for news (#59)
+[33m4f7655b[m fix: netlify caching from Cloudflare (#57)
+[33m266398a[m chore(travis-CI): update testable-projects-fcc bundle
+[33mf2b8e94[m fix: title on landing page
+[33m0645641[m fix: update 404 page
+[33m1dd58fb[m fix: update landing page
+[33m89dd269[m Travis CI testable-projects-fcc
+[33m2910fc9[m feat: add generated favicons (#54)
+[33m27e86a0[m chore: add demo projects images to applicable sub folders (#56)
+[33m8728f51[m fix: add weather icons for demo-projects (#55)
+[33mb84ea64[m Travis CI testable-projects-fcc
+[33m1b2c557[m Travis CI testable-projects-fcc
+[33m45c132f[m feat: Add cobol course content (#53)
+[33mb843475[m feat: add news cover photo (#52)
+[33m6268e80[m Travis CI testable-projects-fcc
+[33mdac7198[m fix: add SameSite header (#51)
+[33md8a80f3[m Travis CI testable-projects-fcc
+[33m355f745[m add: audio file for Pomodoro Clock example project (#50)
+[33mcc1058f[m Travis CI testable-projects-fcc
+[33mda28286[m feat: add accepted payments img
+[33m3c5d4fd[m Feat/add social img optimize (#48)
+[33m9f7debd[m feat: add social images (#47)
+[33ma6167ef[m Travis CI testable-projects-fcc
+[33m9858a53[m Travis CI testable-projects-fcc
+[33m14194bb[m feat: add data files for machine learning projects (#46)
+[33m9dc1e49[m Travis CI testable-projects-fcc
+[33m4a03267[m fix: update headers for news-assets
+[33m49dda89[m feat: add new logos to /platform/universal
+[33m3b89bfb[m fix: update payment assets (#44)
+[33mfa19b61[m feat: payment methods small and large (#43)
+[33m5fd018a[m fix:bust cache for payment asset (#42)
+[33m7c724ce[m fix: update payment asset name (#41)
+[33md4085ee[m fix: optimize payment methods (#40)
+[33m6429408[m feat: add payment options
+[33m32d0e42[m Travis CI testable-projects-fcc
+[33m75f98e7[m fix: Replaced original image with the one Quincy suggested
+[33m2356311[m feat: Added image for the survey form testable project
+[33m49bc909[m fix: Removed Font Awesome assets
+[33mac6ba00[m feat: new small logo (#36)
+[33mccd31d5[m feat: set headers for CORS
+[33mbb6f84b[m feat: Add login assets (#34)
+[33m2927be1[m docs: create contribution guidelines
+[33maaf6c14[m docs: update readme
+[33mdc061a5[m Travis CI testable-projects-fcc
+[33m511d599[m Travis CI testable-projects-fcc
+[33m8946638[m fix: remove codeowners
+[33ma57e467[m feat: Add Algolia Search and Autocomplete (#32)
+[33m7c517b1[m fix: update prism background color (#31)
+[33mcc0ef2e[m fix: add markup templating (#30)
+[33mf0c9da0[m feat: add libraries and minify existing ones (#29)
+[33m33cbe08[m Merge pull request #27 from scissorsneedfoodtoo/feat/add-prism-jsx
+[33mcc507d5[m Added prism-jsx.min.js file
+[33m78fb494[m feat: add prisim to news assets (#26)
+[33ma8f4491[m Merge pull request #25 from lasjorg/cdn/add-images-for-portfolio-example-project
+[33m2e6fdb5[m Add images for example project Personal Portfolio Webpage
+[33mb12294a[m fix: move image assets into build dir (#23)
+[33me79809a[m removed png file for signature since we have svg now (#22)
+[33ma5d7fec[m docs: create codeowners to avoid, by passed merges
+[33mb8db60c[m Merge pull request #21 from caglarturali/master
+[33m2a5e89a[m Merge pull request #20 from saranshkataria/master
+[33me3c19fe[m Convert signature image into SVG
+[33m598e14b[m added images for the freecodecamp website
+[33m9306a25[m Travis CI testable-projects-fcc
+[33mb98acb4[m Travis CI testable-projects-fcc
+[33m6c7e35c[m Travis CI testable-projects-fcc
+[33m27ce489[m Travis CI testable-projects-fcc
+[33m7f35b08[m Chore/updatetpbundle (#19)
+[33mfdcc9da[m update bundle (#17)
+[33m2f075ff[m update bundle (#15)
+[33m4dc1e88[m fix(bootstrap): Adds missing styles (#12)
+[33m140ae09[m regular PR (#11)
+[33m047c0de[m update testable-projects bundle (#10)
+[33me4b7131[m fix(bootstrap): Move bootstrap files to the deployed directory (#9)
+[33m9a14033[m feat(bootstrap): CDN our build of bootstrap (#8)
+[33m546a4f8[m update bundle (#7)
+[33me558041[m update bundle (#6)
+[33m729f3c3[m update bundle.js (#5)
+[33me6c2ae4[m updated bundle.js (#4)
+[33m6c849bd[m add the rest of the data from the testable-projects repo (#3)
+[33m56d18c2[m adding data folder with choropleth map counties.json file (#2)
+[33m78b5d27[m feat: add the static assets (#1)
+[33md176a89[m Initial commit
